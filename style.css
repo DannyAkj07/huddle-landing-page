@@ -1,0 +1,147 @@
+   @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   } 
+
+   body{
+    font-family:"Open Sans", sans-serif ;
+    font-weight: 400;
+    max-width: 1440px;
+    background-color: hsl(257, 40%, 49%);
+    background-image: url(./images/bg-desktop.svg); 
+    
+   }
+
+   .huddle{
+    margin: 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    'header header'
+    'left right'
+    'footer footer'
+    ;
+    gap: 40px;
+   
+   }
+
+   .card_head{
+    grid-area: header;
+    margin-bottom: 50px;
+   }
+
+   .card_illustration{
+    grid-area: left;
+   }
+
+   .card_word{
+    grid-area: right;
+   }
+
+   .card_foot{
+    grid-area: footer;
+    text-align: right;
+   }
+
+
+
+   .card_word > h3{
+    color: white;
+    font-family:  "Poppins", sans-serif ;
+    font-weight: 600;
+    font-size: 40px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+   }
+
+
+   .card_word > p{
+    font-weight: 400;
+    font-size: 17px;
+    color: white;
+    margin-bottom: 30px;
+   }
+
+   .card_word > a{
+    text-decoration: none;
+    background-color: white;
+    padding: 10px 50px;
+    border-radius: 50px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    
+   }
+ 
+
+   .social_icon{
+    border: 1px solid;
+    border-radius: 50%;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+   }
+
+    .attribution {
+        
+         font-size: 11px; 
+         text-align: center;
+         color: white;
+         }
+
+    .attribution a { 
+       color: hsl(300, 69%, 71%);
+       
+     }
+    
+     @media(max-width:720px){
+        body{
+            width: 100%;
+            background-image: url(./images/bg-mobile.svg);
+            background-repeat: no-repeat;
+            background-size: cover;        
+
+        }
+
+        .huddle{
+            grid-template-columns: 1fr;
+            width: 100%;
+                      
+        }
+        .card_illustration{
+            text-align: center;
+        }
+
+        .card_word > h3{
+            font-size: 60px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .card_word > p{
+            font-size: 30px;
+            line-height: 1.4;
+        }
+        .card_word{
+            grid-column: 1;
+            grid-row: 3;
+            text-align: center;
+        }
+
+         .card_foot{
+            grid-column: 1;
+            grid-row: 5;
+           text-align: center;  
+         }
+
+         .card_word > a{
+            padding: 10px 100px;
+            
+         }
+
+         .attribution{
+            display: flex;
+            justify-content: center;
+         }
+       
+} 
